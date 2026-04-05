@@ -216,6 +216,11 @@ type State = {
   transition: Continue | undefined
 }
 
+/**
+ * 大模型访问方法
+ *
+ * @param params
+ */
 export async function* query(
   params: QueryParams,
 ): AsyncGenerator<

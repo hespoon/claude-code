@@ -407,6 +407,7 @@ export class QueryEngine {
       }
     }
 
+    // 对用户问题拦截，处理 slash 命令，如 /help 等
     const {
       messages: messagesFromUserInput,
       shouldQuery,
@@ -672,6 +673,7 @@ export class QueryEngine {
       ? countToolCalls(this.mutableMessages, SYNTHETIC_OUTPUT_TOOL_NAME)
       : 0
 
+    // 真正的模型调用循环
     for await (const message of query({
       messages,
       systemPrompt,
