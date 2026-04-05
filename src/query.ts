@@ -309,6 +309,7 @@ async function* queryLoop(
   )
 
   // eslint-disable-next-line no-constant-condition
+  // 核心对话循环
   while (true) {
     // Destructure state at the top of each iteration. toolUseContext alone
     // is reassigned within an iteration (queryTracking, messages updates);
